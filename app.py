@@ -110,7 +110,7 @@ if page == "Predict Image":
         st.image(
             image,
             caption="Uploaded Image",
-            use_container_width=True
+            width=400
         )
 
         img = image.resize((128,128))
