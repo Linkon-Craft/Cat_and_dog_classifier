@@ -4,6 +4,12 @@ import numpy as np
 from PIL import Image  
 
 
+st.set_page_config(
+    page_title="Cat vs Dog Classifier",
+    page_icon="🐱",
+    layout="wide"
+)
+
 st.markdown("""
 <style>
 
@@ -17,14 +23,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-            
 
-
-st.set_page_config(
-    page_title="Cat vs Dog Classifier",
-    page_icon="🐱",
-    layout="wide"
-)
 
 
 page = st.sidebar.radio(
