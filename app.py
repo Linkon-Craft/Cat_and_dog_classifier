@@ -109,11 +109,11 @@ Purpose: Reduces overfitting.
 * Encourages the model to learn more robust features.
 
 Dense(1)
+Sigmoid
 Purpose: Produces the final prediction.
 * Contains one output neuron.
-* Uses the Sigmoid activation function to generate a probability between 0 and 1.           
+* Uses the Sigmoid activation function to generate a probability between 0 and 1.     
 
-Sigmoid
 """)
 
 
