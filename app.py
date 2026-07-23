@@ -64,20 +64,55 @@ if page == "Model Information":
 
     st.code("""
 Conv2D(32)
-MaxPooling2D()
+Purpose: Extracts basic visual features from the input image.
 
-Conv2D(64)
+* Uses 32 filters to detect simple patterns.
+* Learns low-level features such as edges, corners, and textures.
+* These features form the foundation for deeper layers.
+                       
 MaxPooling2D()
+Purpose: Reduces the size of the feature maps.
+            
+Conv2D(64)
+Purpose: Learns more detailed image features.       
+* Uses 64 filters.
+            
+MaxPooling2D()
+Purpose: Further compresses the feature maps.
+* Removes redundant information.
+* Speeds up training.
+* Helps reduce overfitting.      
+
 
 Conv2D(128)
+Purpose: Learns high-level image representations.
+* Uses 128 filters.
+* Identifies complex structures and important visual characteristics.
+* Helps distinguish between different image classes.                      
+
 MaxPooling2D()
-
+Purpose: Performs one final reduction of feature map size.
+* Keeps the strongest features.
+            
 Flatten()
-
+Purpose: Converts the extracted features into a one-dimensional vector.
+* Changes the 2D feature maps into a single vector.
+            
 Dense(128)
+Purpose: Learns relationships between the extracted features.
+* Combines all learned image features.
+* Builds high-level representations used for classification.          
+
 Dropout(0.5)
+Purpose: Reduces overfitting.
+* Randomly disables 50% of neurons during training.
+* Encourages the model to learn more robust features.
 
 Dense(1)
+Purpose: Produces the final prediction.
+* Contains one output neuron.
+* Uses the Sigmoid activation function to generate a probability between 0 and 1.           
+
 Sigmoid
 """)
 
